@@ -1,0 +1,11 @@
+.pipeline-panel{border:1px solid var(--border);border-radius:8px;background:var(--card)}
+.pipeline-label{font-family:var(--font-jetbrains),monospace;font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted-foreground)}
+.pipeline-button{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:1px solid var(--border);border-radius:5px;padding:.7rem 1rem;font-size:.8rem;transition:background .2s,border-color .2s}
+.pipeline-button:hover:not(:disabled){border-color:var(--lime);background:var(--secondary)}
+.pipeline-button:disabled{opacity:.4;cursor:not-allowed}
+.pipeline-primary{background:var(--lime);color:var(--primary-foreground);border-color:var(--lime)}
+.pipeline-primary:hover:not(:disabled){background:var(--foreground)}
+.pipeline-table{width:100%;border-collapse:collapse;text-align:left;font-size:12px;white-space:nowrap}
+.pipeline-table th{font-weight:400;color:var(--muted-foreground);font-size:10px;text-transform:uppercase;letter-spacing:.08em}
+.pipeline-table th,.pipeline-table td{padding:.85rem 1rem;border-bottom:1px solid var(--border)}
+.pipeline-grid{background-image:linear-gradient(rgba(200,230,140,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(200,230,140,.035) 1px,transparent 1px);background-size:24px 24px}
