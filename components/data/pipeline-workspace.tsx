@@ -111,7 +111,7 @@ export function PipelineWorkspace() {
     </div>
     <div className="mt-5 flex flex-wrap items-end justify-between gap-6">
       <div><h1 className="text-4xl font-medium leading-tight tracking-tight md:text-6xl">Pipeline <span className="font-serif italic text-lime">Black Box.</span></h1><p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">Break the pipeline. Follow the evidence. Process real transactions, trace failures, and bring the ledger back into balance.</p></div>
-      <button className="pipeline-button" onClick={download}><ArrowDownToLine className="size-4" aria-hidden /> Export run</button>
+      <div className="flex flex-col items-start gap-4 md:items-end"><p className="font-mono text-[10px] uppercase tracking-[.12em] text-muted-foreground">Built by Palash Verma</p><button className="pipeline-button" onClick={download}><ArrowDownToLine className="size-4" aria-hidden /> Export run</button></div>
     </div>
 
     <PipelineUpload active={Boolean(upload)} onLoad={input => { setStreaming(false); setSelected(null); setTab('events'); setUpload(input); setActions([]) }} />
